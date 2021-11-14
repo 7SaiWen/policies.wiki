@@ -1,3 +1,4 @@
+### [English Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policies-(En))
 # 隐私政策
 _更新日期：2020年11月10日_
 
@@ -75,3 +76,5 @@ _更新日期：2020年11月10日_
 去标识化：指通过对个人信息的技术处理，使其在不借助额外信息的情况下，无法识别个人信息主体的过程。
 匿名化：指通过对个人信息的技术处理，使得个人信息主体无法被识别，且处理后的信息不能被复原的过程。
 中国或“中国境内：指中华人民共和国大陆地区，仅为本隐私政策之目的，不包含香港特别行政区、澳门特别行政区和台湾地区。
+
+### [English Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policies-(En))
