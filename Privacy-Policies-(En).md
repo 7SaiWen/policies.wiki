@@ -2,7 +2,7 @@
 _Effective Date：Nov,11,2021_
 # Introduction
 This Privacy Policy (the “Policy”) describes how SaiWen Studio and its affiliates. (also referred to as “SaiWen,” “Company,” “we,” “us,” or “our”), collects, stores, uses and protects your information when you use our any mobile applications that hyperlink to this Policy and are available for download in the Google Play Store, Apple App Store or any other third party app store, or are pre-installed on third party devices (the “Apps”), or any other websites, pages, features, or content owned or operated by SaiWen (collectively, including the Site and Apps, the “Services”).
-This Privacy Policy is part of, and is governed by, the terms and conditions set forth in our Terms of Service located at https://www.cmcm.com/policies/terms-of-service. Please read the Terms of Service carefully before you use our Services.
+This Privacy Policy is part of, and is governed by, the terms and conditions set forth in our Terms of Service located at https://github.com/7SaiWen/policies/wiki/Terms-of-Service. Please read the Terms of Service carefully before you use our Services.
 
 # Acceptance of this Policy
 By accessing, visiting or using our Services, you warrant and represent that you have read, understood and agreed to this Policy and our Terms of Service.  If you disagree with anything in this Policy, you must not use or access the Services.
