@@ -1,4 +1,4 @@
-### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policies)
+### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policy)
 _Effective Date：Nov,11,2021_
 # Introduction
 This Privacy Policy (the “Policy”) describes how SaiWen Studio and its affiliates. (also referred to as “SaiWen,” “Company,” “we,” “us,” or “our”), collects, stores, uses and protects your information when you use our any mobile applications that hyperlink to this Policy and are available for download in the Google Play Store, Apple App Store or any other third party app store, or are pre-installed on third party devices (the “Apps”), or any other websites, pages, features, or content owned or operated by SaiWen (collectively, including the Site and Apps, the “Services”).
@@ -131,4 +131,4 @@ How to find our contact information:
 * Tap the app to open the detailed page;
 * Scroll down to review the contact information listed.
 
-### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policies)
+### [Chinese Version](https://github.com/7SaiWen/policies/wiki/Privacy-Policy)
