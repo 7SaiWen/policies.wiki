@@ -28,19 +28,13 @@ When you use our Services, we do **not** collect, store, or upload any personal 
 
 All data remains **locally on your device**, and is never transmitted to our servers or shared with any third party.
 
----
-
 ## 2. No Tracking or Analytics
 
 This app does **not** run any background tracking services or integrate third-party SDKs for analytics, user behavior tracking, or advertising purposes.
 
----
-
 ## 3. No Data Sharing with Third Parties
 
 Since we do not collect any personal data, we do not share, sell, or exchange user data with any third parties.
-
----
 
 ## 4. Permissions
 
